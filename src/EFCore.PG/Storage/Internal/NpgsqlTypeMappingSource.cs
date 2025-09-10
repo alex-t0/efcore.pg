@@ -128,7 +128,7 @@ public class NpgsqlTypeMappingSource : RelationalTypeMappingSource
     private readonly NpgsqlCircleTypeMapping _circle = NpgsqlCircleTypeMapping.Default;
 
     // uint/ulong mappings
-    private readonly NpgsqlUIntTypeMapping _xid = new("xid", NpgsqlDbType.Xid);
+    private readonly NpgsqlULongTypeMapping _xid = new("xid", NpgsqlDbType.Xid);
     private readonly NpgsqlULongTypeMapping _xid8 = new("xid8", NpgsqlDbType.Xid8);
     private readonly NpgsqlUIntTypeMapping _oid = new("oid", NpgsqlDbType.Oid);
     private readonly NpgsqlUIntTypeMapping _cid = new("cid", NpgsqlDbType.Cid);
